@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite" verbose="2" preserve-order="true" parallel="tests" thread-count="3" >
+          <test name ="API">
+
+        <classes>
+            <class name="Parallel_By_Tests.APISmoke"> </class>
+        </classes>
+    </test>
+
+    <test name ="DB">
+
+        <classes>
+            <class name="Parallel_By_Tests.DBSmoke"> </class>
+        </classes>
+    </test>
+
+    <test name ="UI">
+
+        <classes>
+            <class name="Parallel_By_Tests.UISmoke"> </class>
+        </classes>
+    </test>
+</suite>
